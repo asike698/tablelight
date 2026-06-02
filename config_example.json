@@ -1,0 +1,6 @@
+{
+    "wifi_ssid": "your_wifi_name",
+    "wifi_password": "your_wifi_password",
+    "weather_api_key": "your_api_key",
+    "city": "wuhan"
+}
